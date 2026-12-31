@@ -1,0 +1,11 @@
++incdir+../vip
++incdir+../env
++incdir+../seq
++incdir+../tests
+../vip/ddr5_if.sv
+../vip/ddr5_pkg.sv
+../env/ddr5_env_pkg.sv
+../seq/ddr5_seq_pkg.sv
+../tests/ddr5_test_pkg.sv
+../tb/ddr5_sva.sv
+../tb/tb_top.sv
